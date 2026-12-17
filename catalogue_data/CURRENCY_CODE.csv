@@ -1,0 +1,313 @@
+Unnamed: 0,Country,Currency,Currency_Code,Numeric_Code
+0,Afghanistan,Afghan Afghani,AFN,971
+1,Albania,Albanian Lek,ALL,008
+2,Algeria,Algerian Dinar,DZD,012
+3,American Samoa,US Dollar,USD,840
+4,Andorra,Euro,EUR,978
+5,Angola,Angolan Kwanza,AOA,973
+6,Anguilla,East Caribbean Dollar,XCD,951
+7,Antarctica,"No universal currency, no shopping malls",-,-
+8,Antigua and Barbuda,East Caribbean Dollar,XCD,951
+9,Argentina,Argentine Peso,ARS,032
+10,Armenia,Armenian Dram,AMD,051
+11,Aruba,Aruban Florin,AWG,533
+12,Australia,Australian Dollar,AUD,036
+13,Austria,Euro,EUR,978
+14,Azerbaijan,Azerbaijan Manat,AZN,031
+15,,,,
+0,Bahamas,Bahamian Dollar,BSD,044
+1,Bahrain,Bahraini Dinar,BHD,048
+2,Bangladesh,Bangladeshi Taka,BDT,050
+3,Barbados,Barbados Dollar,BBD,052
+4,Belarus,Belarusian Ruble,BYR,974
+5,Belgium,"Euro
+    replaced Belgium Francs","EUR
+BEF",978056
+6,Belize,Belize Dollar,BZD,084
+7,Benin,CFA Franc BCEAO,XOF,952
+8,Bermuda,Bermudian Dollar,BMD,060
+9,Bhutan,"Bhutanese Ngultrum
+    Indian Rupee","BTN
+    INR","064
+    356"
+10,Bolivia,Boliviano,BOB,068
+11,Bosnia and Herzegovina,Convertible Mark,BAM,977
+12,Botswana,Pula,BWP,072
+13,Brazil,Brazilian Real,BRL,986
+14,Brunei Darussalam,Brunei Dollar,BND,096
+15,Bulgaria,Bulgarian Lev,BGN,975
+16,Burkina Faso,CFA Franc BCEAO,XOF,952
+17,Burundi,Burundi Franc,BIF,108
+0,Cambodia,Cambodian Riel (the US Dollar is the de facto currency),KHR,116
+1,Cameroon,CFA Franc BEAC,XAF,950
+2,Canada,Canadian Dollar,CAD,124
+3,Cape Verde,Cape Verde Escudo,CVE,132
+4,Cayman Islands,Cayman Islands Dollar,KYD,136
+5,Central African Republic,CFA Franc BEAC,XAF,950
+6,Chad,CFA Franc BEAC,XAF,950
+7,Chile,Chilean Peso,CLP,152
+8,China,Renminbi (Yuan),CNY,156
+9,Christmas Island,Australian Dollar,AUD,036
+10,Cocos (Keeling) Islands,Australian Dollar,AUD,036
+11,Colombia,Colombian Peso,COP,170
+12,Comoros,Comoro Franc,KMF,174
+13,"Congo, Dem. Republic",Franc Congolais,CDF,976
+14,"Congo, Republic of",CFA Franc BEAC,XAF,950
+15,Cook Islands,New Zealand Dollar,NZD,554
+16,Costa Rica,Costa Rican Colón,CRC,188
+17,Cote D'Ivoire,CFA Franc BCEAO,XOF,952
+18,Croatia/Hrvatska,Croatian Kuna,HRK,191
+19,Cuba,Cuban Peso,CUP,192
+20,Cyprus,Euro; official currency in Northern Cyprus is the Turkish lira,"EUR
+    TRY","978
+    949"
+21,Czech Republic,Czech Koruna,CZK,203
+0,Denmark,Danish Kroner,DKK,208
+1,Djibouti,Djibouti Franc,DJF,262
+2,Dominica,East Caribbean Dollar,XCD,951
+3,Dominican Republic,Dominican Peso,DOP,214
+0,Ecuador,US Dollar (plus Ecuadorian centavo coins),USD,840
+1,Egypt,Egyptian Pound,EGP,818
+2,El Salvador,"Salvadoran Colón (colón is out of circulation)
+    US Dollar","SVC
+    USD","222
+    840"
+3,Equatorial Guinea,CFA Franc BEAC,XAF,950
+4,Eritrea,Nakfa,ERN,232
+5,Estonia,Euro replaced Estonian Kroon in 2011.,EEK,233
+6,Ethiopia,Ethiopian Birr,ETB,230
+0,Falkland Islands (Malvinas),Falkland Islands pound,FKP,238
+1,Faroe Islands,"Faroese króna (notes only), the Danish krone is also in use",FOK,208
+2,Fiji,Fiji Dollar,FJD,242
+3,Finland,"Euro
+    replaced Markka","EUR
+FIM","978
+246"
+4,France,"Euro
+    replaced French Franc","EUR
+FRF","978
+250"
+5,French Guiana,Euro,EUR,978
+6,French Polynesia,CFP Franc,XPF,953
+7,French Southern Territories,Euro,EUR,978
+0,Gabon,CFA Franc BEAC,XAF,950
+1,Gambia,Dalasi,GMD,270
+2,Georgia,Lari,GEL,981
+3,Germany,"Euro
+    replaced Deutsche Mark","EUR
+DEM","978
+280"
+4,Ghana,Cedi,GHC,288
+5,Gibraltar,Gibraltar Pound,GIP,292
+6,Greece,"Euro
+    replaced Drachma","EUR
+GRD","978
+300"
+7,Greenland,Danish Krone,DKK,208
+8,Grenada,East Caribbean Dollar,XCD,951
+9,Guadeloupe,Euro,EUR,978
+10,Guam,US Dollar,USD,840
+11,Guatemala,Quetzal,GTQ,320
+12,Guinea,Guinea Franc,GNF,324
+13,Guinea-Bissau,"Guinea-Bissau Peso
+    CFA Franc BCEAO","GWP
+    XOF","624
+    952"
+14,Guyana,Guyana Dollar,GYD,328
+0,Haiti,"Haitian Gourde
+    US Dollar","HTG
+    USD","332
+    840"
+1,Holy See,"Euro
+    replaced Lira","EUR
+    ITL","978
+    380"
+2,Honduras,Lempira,HNL,340
+3,Hong Kong,Hong Kong Dollar,HKD,344
+4,Hungary,Forint,HUF,348
+0,Iceland,Iceland Krona,ISK,352
+1,India,Indian Rupee,INR,356
+2,Indonesia,Rupiah,IDR,360
+3,Iran,Iranian Rial,IRR,364
+4,Iraq,Iraqi Dinar,IQD,368
+5,Ireland,"Euro
+    replaced Irish Pound (Punt)","EUR
+    IEP","978
+    372"
+6,Israel,New Israeli Sheqel,ILS,376
+7,Italy,"Euro
+    replaced Lira","EUR
+    ITL","978
+    380"
+0,Jamaica,Jamaican Dollar,JMD,388
+1,Japan,Yen,JPY,392
+2,Jordan,Jordanian Dinar,JOD,400
+0,Kazakhstan,Tenge,KZT,398
+1,Kenya,Kenyan Shilling,KES,404
+2,Kiribati,Australian Dollar,AUD,36
+3,Korea (North Korea),North Korean Won,KPW,408
+4,Korea (South Korea),Won,KRW,410
+5,Kuwait,Kuwaiti Dinar,KWD,414
+6,Kyrgyzstan,Som,KGS,417
+0,Lao,Kip,LAK,418
+1,Latvia,"Euro, since 1 January 2014 replaced Latvian Lats",EUR,978
+2,Lebanon,Lebanese Pound,LBP,422
+3,Lesotho,Loti (plural Maloti). It is equivalent to the South African Rand.,LSL,426
+4,Liberia,Liberian Dollar,LRD,430
+5,Libya,Lybian Dinar,LYD,434
+6,Liechtenstein,Swiss Franc,CHF,756
+7,Lithuania,Euro replaced Lithuanian Litas,LTL,440
+8,Luxembourg,"Euro
+    replaced Luxembourg Franc","EUR
+LUF","978
+442"
+0,Macau,Macanese Pataca,MOP,446
+1,"Macedonia, Rep. of",Macedonian Denar,MKD,807
+2,Madagascar,Malagasy Franc,MGF,450
+3,Malawi,Kwacha,MWK,454
+4,Malaysia,Malaysian Ringgit,MYR,458
+5,Maldives,Rufiyaa,MVR,462
+6,Mali,CFA Franc BCEAO,XOF,952
+7,Malta,Maltese Lira,MTL,470
+8,Marshall Islands,US Dollar,USD,840
+9,Martinique,Euro,EUR,978
+10,Mauritania,Ouguiya,MRO,478
+11,Mauritius,Mauritius Rupee,MUR,480
+12,Mayotte (DROM France),Euro,EUR,978
+13,Mexico,Mexican Peso,MXN,484
+14,"Micronesia, Federal States of",US Dollar,USD,840
+15,"Moldova, Republic of",Moldovan Leu,MDL,498
+16,Monaco,Euro,EUR,978
+17,Mongolia,"Mongolia Tughrik (Tugrik, Tugrug, tögrög)",MNT,496
+18,Montenegro,Euro,EUR,978
+19,Montserrat,East Caribbean Dollar,XCD,951
+20,Morocco,Moroccan Dirham,MAD,504
+21,Mozambique,Mozambican Metical,MZM,508
+22,Myanmar (Burma),Burmese Kyat,MMK,104
+0,Namibia,"Namibia Dollar
+    South African Rand","NAD
+    ZAR","516
+    710"
+1,Nauru,Australian Dollar,AUD,036
+2,Nepal,Nepalese Rupee,NPR,524
+3,Netherlands,"Euro
+    replaced Netherlands Guilder","EUR
+NLG","978
+528"
+4,"Netherlands Antilles
+    Curaçao, Sint Maarten",Netherlands Antilles Guilder,ANG,532
+5,New Caledonia,CFP Franc (South Pacific Franc),XPF,953
+6,New Zealand,New Zealand Dollar,NZD,554
+7,Nicaragua,Nicaraguan Córdoba (córdoba oro),NIO,558
+8,Niger,West African CFA Franc,XOF,952
+9,Nigeria,Nigerian Naira,NGN,566
+10,Niue,New Zealand Dollar,NZD,554
+11,Northern Mariana Islands,US Dollar,USD,840
+12,Norway,Norwegian Krone,NOK,578
+0,Oman,Omani Rial,OMR,512
+0,Pakistan,Pakistan Rupee,PKR,586
+1,Palau,US Dollar,USD,840
+2,State of Palestine,"Egyptian Pound
+    Israeli New Shekel
+    Jordanian Dinar","EGP
+    ILS
+    JOD",
+3,Panama,"Panamanian Balboa
+    US Dollar","PAB
+    USD","590
+    840"
+4,Papua New Guinea,Papua New Guinean Kina,PGK,598
+5,Paraguay,Paraguayan Guarani,PYG,600
+6,Peru,Peruvian (Nuevo) Sol,PEN,604
+7,Philippines,Philippine Peso,PHP,608
+8,Pitcairn Island,New Zealand Dollar,NZD,554
+9,Poland,Polish Zloty (złoty),PLN,985
+10,Portugal,"Euro
+    replaced Portugese Escudo","EUR
+PTE","978
+620"
+11,Puerto Rico,US Dollar,USD,840
+0,Qatar,Qatari Rial,QAR,634
+0,Reunion Island,Euro,EUR,978
+1,Romania,Leu,ROL,642
+2,Russian Federation,"Russian Ruble
+    Russian Ruble","RUR
+    RUB","810
+    643"
+3,Rwanda,Rwanda Franc,RWF,646
+0,Saint Helena,Saint Helena Pound,SHP,654
+1,Saint Kitts and Nevis,East Caribbean Dollar,XCD,951
+2,Saint Lucia,East Caribbean Dollar,XCD,951
+3,Saint Vincent and the Grenadines,East Caribbean Dollar,XCD,951
+4,Samoa,Tala,WST,882
+5,San Marino,Euro,EUR,978
+6,Sao Tome and Principe,Dobra,STD,678
+7,Saudi Arabia,Saudi Riyal,SAR,682
+8,Senegal,CFA Franc BCEAO,XOF,952
+9,Serbia,Serbian Dinar,CSD,891
+10,Seychelles,Seychelles Rupee,SCR,690
+11,Sierra Leone,Leone,SLL,694
+12,Singapore,Singapore Dollar,SGD,702
+13,Slovakia (Slovak Republic),"Euro since 1. 1. 2009 
+    replaced Slovak Koruna","EUR
+    SKK","978
+    703"
+14,Slovenia,"Euro since 1. 1. 2007 
+    replaced Slovenian Tolar","EUR
+SIT","978
+705"
+15,Solomon Islands,Solomon Islands Dollar,SBD,090
+16,Somalia,Somali Shilling,SOS,706
+17,South Africa,Rand,ZAR,710
+18,South Sudan,"South Sudanese pound
+    since 18. July 2011",SSP,728
+19,Spain,"Euro
+    replaced Spanish Peseta","EUR
+ESP","978
+724"
+20,Sri Lanka,Sri Lanka Rupee,LKR,144
+21,Sudan,"Sudanese Dinar [obsolete]
+    since 10. Jan. 2007 Sudanese Pound","SDD
+    SDG","736
+    938"
+22,Suriname,Suriname Guilder,SRG,740
+23,Swaziland,Lilangeni,SZL,748
+24,Sweden,Swedish Krona,SEK,752
+25,Switzerland,Swiss Franc,CHF,756
+26,Syrian Arab Republic,Syrian Pound,SYP,760
+0,"Taiwan, Republic of China",New Taiwan Dollar,TWD,901
+1,Tajikistan,Somoni,TJS,972
+2,Tanzania,Tanzanian Shilling,TZS,834
+3,Thailand,Thai Baht,THB,764
+4,Timor Leste,US Dollar,USD,840
+5,Togo,CFA Franc BCEAO,XOF,952
+6,Tokelau,New Zealand Dollar,NZD,554
+7,Tonga,Paʻanga,TOP,776
+8,Trinidad and Tobago,Trinidad and Tobago Dollar,TTD,780
+9,Tunisia,Tunisian Dinar,TND,788
+10,Turkey,"Yeni Türk Liras (YTL)
+    on 1 January 2005 New Turkish Lira replaced Turkish Lira (TRL)",TRY,949
+11,Turkmenistan,Manat,TMM,795
+12,Turks and Caicos Islands,US Dollar,USD,840
+13,Tuvalu,Australian Dollar,AUD,36
+0,Uganda,Uganda Shilling,UGX,800
+1,Ukraine,Ukrainian Hryvnia,UAH,980
+2,United Arab Emirates,UAE Dirham,AED,784
+3,United Kingdom,Pound Sterling,GBP,826
+4,United States,"US Dollar r (Same day)
+    US Dollar r (Next day)","USS
+    USN","998
+    997"
+5,Uruguay,Uruguayan Peso,UYU,858
+6,Uzbekistan,Uzbekistan Sum,UZS,860
+0,Vanuatu,Vanuatu Vatu,VUV,548
+1,Vatican City State (Holy See),Euro,EUR,978
+2,Venezuela,Venezuelan Bolívar,VEF,937
+3,Vietnam,Vietnamese Dong,VND,704
+4,Virgin Islands (British),US Dollar,USD,840
+5,Virgin Islands (U.S.),US Dollar,USD,840
+0,Wallis and Futuna Islands,CFP Franc,XPF,953
+1,Western Sahara,Moroccan Dirham,MAD,504
+0,Yemen,Yemeni Rial,YER,886
+0,Zambia,"Zambian Kwacha (As of 30 June 2013, ZMK is no longer legal tender)",ZMW,894
+1,Zimbabwe,Zimbabwe Dollar,ZWD,716
