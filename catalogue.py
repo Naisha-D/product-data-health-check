@@ -1,6 +1,3 @@
-"""Profile CSV/Excel files and draft a metadata catalogue.
-Usage: python catalogue.py <folder_with_files>
-"""
 import sys, re
 from pathlib import Path
 import pandas as pd

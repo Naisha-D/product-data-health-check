@@ -1,7 +1,7 @@
 """Product Master Data Health Check (data: Open Food Facts).
-  python healthcheck.py download   # fetch products into data/products.csv
-  python healthcheck.py check      # profile, find duplicates, build golden records
-  python healthcheck.py score      # precision, after you fill review_sample.csv
+  python healthcheck.py download
+  python healthcheck.py check
+  python healthcheck.py score
 """
 import sys, re, json, time, unicodedata
 from difflib import SequenceMatcher
@@ -85,7 +85,7 @@ def check():
                 parent[root(j)] = root(i)
     df["group"] = [root(i) for i in range(len(df))]
 
-    # Golden record: start from the most complete row, fill its gaps from the others
+    # Golden record
     golden, decisions = [], []
     df["completeness"] = df[FIELDS].ne("").sum(axis=1)
     for gid, g in df.groupby("group"):
