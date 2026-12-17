@@ -39,8 +39,16 @@ Checks the quality of chocolate and biscuit product data and proposes merges for
     python healthcheck.py download
     python healthcheck.py check
 
-## Metadata catalogue
-`catalogue.py` profiles CSV/Excel files and drafts a metadata catalogue: `python catalogue.py <folder>`
-
 ## BigQuery check
 `quality_checks.sql` on the 1,995 golden records: 1,167 missing quantity (58.5%) and 50 missing brand (2.5%).
+
+## Metadata catalogue
+`catalogue.py` profiles CSV/Excel files and drafts a classification for each. I ran it on 10 public Kaggle files (156 columns); results are in `metadata_catalogue.xlsx`.
+
+- The rule-based labels matched the reviewed categories for 4 of 10 files. The rules miss many lookup, mapping and product files.
+- Recommended dispositions: 5 automate, 3 retain, 2 consolidate.
+- The coffee listings file has 402 duplicate rows.
+- Refresh frequency, downstream consumers and approval process are recorded as unknown. Owner is the Kaggle publisher, not necessarily the data owner.
+- Personal sample values were removed before publishing. Source files are not included.
+
+Run: `python catalogue.py <folder>` (`.xls` files also need `pip install xlrd`). The script writes a fresh draft, so reviewed entries must be kept in a separate copy.
